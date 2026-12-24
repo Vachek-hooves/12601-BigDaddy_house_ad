@@ -1,0 +1,49 @@
+{
+  "engine_enabled": true,
+  "interstitial_every_n_actions": 4,
+  "interstitial_every_n_actions_max": 6,
+  "interstitial_min_interval_ms": 60000,
+  "interstitial_min_watch_ms": 3000,
+  "creatives": [
+    {
+      "id": "interstitial_1",
+      "format": "image",
+      "placements": ["interstitial"],
+      "image_url": "https://vachek-hooves.github.io/12601-BigDaddy_house_ad/media/interstitial-1.png",
+      "title": "Plink Boom",
+      "cta_text": "View on Google Play",
+      "bundle_id": "com.spaintravelcompass",
+      "store_url": "https://play.google.com/store/apps/details?id=com.spaintravelcompass"
+    },
+    {
+      "id": "interstitial_2",
+      "format": "image",
+      "placements": ["interstitial"],
+      "image_url": "https://vachek-hooves.github.io/12601-BigDaddy_house_ad/media/interstitial-2.png",
+      "title": "Plink Boom",
+      "cta_text": "View on Google Play",
+      "bundle_id": "com.spaintravelcompass",
+      "store_url": "https://play.google.com/store/apps/details?id=com.spaintravelcompass"
+    },
+    {
+      "id": "interstitial_3",
+      "format": "image",
+      "placements": ["interstitial"],
+      "image_url": "https://vachek-hooves.github.io/12601-BigDaddy_house_ad/media/interstitial-3.png",
+      "title": "Plink Boom",
+      "cta_text": "View on Google Play",
+      "bundle_id": "com.spaintravelcompass",
+      "store_url": "https://play.google.com/store/apps/details?id=com.spaintravelcompass"
+    },
+    {
+      "id": "banner_1",
+      "format": "text",
+      "placements": ["banner"],
+      "icon_url": "https://vachek-hooves.github.io/12601-BigDaddy_house_ad/media/interstitial-1.png",
+      "title": "Plink Boom",
+      "cta_text": "Google Play",
+      "bundle_id": "com.spaintravelcompass",
+      "store_url": "https://play.google.com/store/apps/details?id=com.spaintravelcompass"
+    }
+  ]
+}
