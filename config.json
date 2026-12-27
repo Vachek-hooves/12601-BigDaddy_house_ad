@@ -39,6 +39,7 @@
       "id": "banner_1",
       "format": "text",
       "placements": ["banner"],
+      "active_to_epoch": 1,
       "icon_url": "https://vachek-hooves.github.io/12601-BigDaddy_house_ad/media/interstitial-1.png",
       "title": "Plink Boom",
       "cta_text": "Google Play",
